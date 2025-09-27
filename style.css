@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+section {
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 40px auto;
+}
+
+section ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+} 
+
+section ul li {
+    list-style: none;
+    background-color: rgb(243, 250, 249);
+    padding: 12px 20px;
+    margin: 5px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+section ul li:hover {
+    background-color: rgb(194, 246, 240);
+}
+
+section ul li.active {
+    background-color: rgb(124, 247, 233);
+}
+
+.product {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    width: 90%;
+    max-width: 1200px;
+    justify-items: center;
+}
+
+.itemBox {
+    width: 100%;
+    max-width: 150px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.itemBox.hide{
+    display: none;
+}
+
+.itemBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.itemBox:hover img {
+    transform: scale(1.1);
+}
+
+@media screen and (max-width: 600px) {
+    section ul li {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .itemBox {
+        max-width: 100px;
+    }
+}
